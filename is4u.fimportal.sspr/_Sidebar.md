@@ -9,4 +9,4 @@
   * [Enable-Sspr](Enable-Sspr)<br />
   * [Disable-Sspr](Disable-Sspr)<br />
   * [Install-LocalizedSspr](Install-LocalizedSspr)<br />
-* [IS4U Migrate](IS4U-Migrate)<br />
+* [IS4U FIM Portal Migrate](IS4U-FIM-Portal-Migrate)<br />

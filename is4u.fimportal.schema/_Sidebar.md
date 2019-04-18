@@ -10,4 +10,4 @@
   * [General Schema Functions](General-Schema-Functions)<br />
   * [Object Functions](Object-Functions)<br />
 * [IS4U FIM Portal SSPR](IS4U-FIM-Portal-SSPR)<br />
-* [IS4U Migrate](IS4U-Migrate)<br />
+* [IS4U FIM Portal Migrate](IS4U-FIM-Portal-Migrate)<br />

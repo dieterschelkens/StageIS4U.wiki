@@ -31,6 +31,7 @@ If you only want to export a certain configuration you can call the following fu
 **Required: Xml files that contain resources from a MIM-Setup environment.**
 
 There are two ways to import a configuration in a MIM-Setup.
+
 * [Start-Migration](Start-Migration) -All:
 ```powershell
 Start-Migration -All

@@ -2,9 +2,9 @@
 
 A user wants to import a complete MIM-Setup from a development configuration (called *devConf* from now on) to a target MIM-Setup in a production configuration (called *prodConf* now).
 The user has access to the MIM installer account from both MIM environments to collect all resources from the configurations.
-Before the user can start importing this configuration, the user needs all the resources from the devConf. To retrieve all these resorces the user has to start an export first.
+Before the user can start importing this configuration, the user wants to get all the resources from the devConf. To retrieve all these resources the user has to start an export first.
 
-If the user wants to use any function of the IS4U.FimPortal module the user has to execute an install from the IS4U-FIM-Powershell-Master folder.
+If the user wants to use any function of the IS4U.FimPortal module, the user has to execute an install from the IS4U-FIM-Powershell-Master folder.
 ```powershell
 ./Install.ps1
 ```
@@ -27,7 +27,7 @@ The user then has to bring the folder to the devConf environment.
 # Comparing
 
 The user has arrived at the prodConf environment and unzips or pastes the folder in a chosen directory.
-The user wants to import the entire configuration so he chooses to do a Compare on all resources.
+The user wants to import the entire configuration so he chooses to do a compare on all resources.
 ```powershell
 Start-Migration -All
 ```
@@ -37,7 +37,7 @@ When calling Start-Migration without paths, two prompts will appear.
 
 * The second prompt will ask where the user wants to save the ConfigurationDelta.xml file. This is the file that will later be used to import the configurations.
 
-Now the compares will begin and the user gets an overview of all the differences and new objects that are found between the devConf and prodConf. Finally a ConfigurationDelta.xml file is created in the folder that the user has chosen.
+Now the compares will begin and the user gets an overview of all the differences and new objects that are found between the devConf and prodConf. From the found differences a ConfigurationDelta.xml file is created in the folder that the user has chosen.
 
 # Importing
 
@@ -45,7 +45,7 @@ The configuration delta file has been created and has to be imported now. The us
 ```powershell
 Start-Migration -ImportDelta
 ```
-The ImportDelta flag will cause the FimDelta.exe program to start. Here the user can choose which objects he wants to keep and import.
+The ImportDelta flag will cause the FimDelta.exe program to start. In this program the user can choose which objects he wants to keep and import.
 The user chooses Object type as the 'Group by' filter as this gives a clear image of what will be imported.
 ![alt text](https://user-images.githubusercontent.com/47977370/56358957-8563f580-61e0-11e9-9106-96eb14e69dbb.PNG "FimDelta.exe program using a ConfigurationDelta.xml")
 

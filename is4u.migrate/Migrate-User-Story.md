@@ -20,7 +20,7 @@ After the command has been executed the user will receive a prompt asking in wha
 > Or the user could declare a path in the export by 'Export-MIMSetup -ExportAll -PathForExport "C:\"'.
 
 When all resources are exported the folder will look something like this:
-![alt text](https://github.com/dieterschelkens/StageIS4U/wiki/ExportFilesExample.png "Created xml config files")
+![alt text](https://user-images.githubusercontent.com/47977370/56358927-649ba000-61e0-11e9-92f7-b7af2058d4d9.PNG "Created xml config files")
 
 The user then has to bring the folder to the devConf environment.
 
@@ -47,7 +47,7 @@ Start-Migration -ImportDelta
 ```
 The ImportDelta flag will cause the FimDelta.exe program to start. Here the user can choose which objects he wants to keep and import.
 The user chooses Object type as the 'Group by' filter as this gives a clear image of what will be imported.
-![alt text](https://github.com/dieterschelkens/StageIS4U/wiki/FimDeltaExample.png "FimDelta.exe program using a ConfigurationDelta.xml")
+![alt text](https://user-images.githubusercontent.com/47977370/56358957-8563f580-61e0-11e9-9106-96eb14e69dbb.PNG "FimDelta.exe program using a ConfigurationDelta.xml")
 
 The user wiches not to import certain resources and deselects them. The user then presses save and closes the application. This will create a ConfigurationDelta2.xml that will be used for the import.
 When the exe is closed the import will automatically begin and the user can see what is being imported. Some objects are up to date even if they are not meant to be in the prodConf, this is because some resources require references to devConf resources that may not be available in the prodConf.

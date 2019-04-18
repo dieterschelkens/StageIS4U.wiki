@@ -6,7 +6,7 @@ For more information about Lithnet visit [Lithnet on GitHub](https://github.com/
 
 # User story example
 
-An example of how to use this migrate module can be found **[HERE](Migrate-User-Story)**. 
+An example of how to use this migrate module can be found at **[Migrate User Story](Migrate-User-Story)**. 
 
 In this example a user exports all resources and imports these resources in a target MIM-Setup.
 

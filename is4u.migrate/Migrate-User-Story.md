@@ -53,3 +53,4 @@ The user wiches not to import certain resources and deselects them. The user the
 When the exe is closed the import will automatically begin and the user can see what is being imported. Some objects are imported again and give the message "up to date" (so are not imported), this is because some resources require references to devConf resources that may not be available in the prodConf.
 
 The import is now done and the new resources are implemented in the prodConf environment.
+The user may have to look for certain references that are not imported. For example users that are linked to certain MPR's, usually different environments have different users and administrators with their own permissions.

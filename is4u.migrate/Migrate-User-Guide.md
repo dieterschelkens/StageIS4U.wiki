@@ -37,9 +37,14 @@ Export-MIMSetup -ExportPortal # Will only export the Portal resources
 ## Comparing and creating a delta configuration file
 
 Before an import can start a delta configuration file has to be created. This file is created by calling [Start-Migration](Start-Migration) with the correct flag. The -All flag will compare all resources from xml files with all resources from the target MIM-Setup. If differences are found or objects from the source are not found in the target setup, the (new or different) objects get written to a ConfigurationDelta.xml file.
+```powershell
+Start-Migration -All
+```
 
-The other flags that are available are -CompareSchema, -ComparePortal and -ComparePolicy, if the user wishes to only compare a certain configuration. Every time a compare is called (for all, schema, portal or policy) all the differences are added to the ConfigurationDelta.xml file. (Duplicates can occur when using multiple compares, but Import-RmConfig from Lithnet will only import new objects or differences to objects in the target MIM-Setup)
-
+The other flags that are available are -CompareSchema, -ComparePortal and -ComparePolicy, if the user wishes to only compare a certain configuration. Every time a compare is called (for all, schema, portal or policy) all the differences are added to the ConfigurationDelta.xml file. (Duplicates can occur when using multiple compares, but Import-RmConfig from Lithnet will only import new objects or differences to existing objects in the target MIM-Setup)
+```powershell
+Start-Migration -CompareSchema -ComparePortal
+```
 > The user can then continue using the [Start-Migration](Start-Migration) function with the -ImportDelta flag (or use [Start-FimDelta](Start-FimDelta) to choose which objects will be imported and call the [Import-Delta](Import-Delta) function themselfs).
 
 ## Importing the delta configuration file

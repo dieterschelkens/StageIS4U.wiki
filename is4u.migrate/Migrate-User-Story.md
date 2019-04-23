@@ -50,6 +50,6 @@ The user chooses Object type as the 'Group by' filter as this gives a clear imag
 ![alt text](https://user-images.githubusercontent.com/47977370/56358957-8563f580-61e0-11e9-9106-96eb14e69dbb.PNG "FimDelta.exe program using a ConfigurationDelta.xml")
 
 The user wiches not to import certain resources and deselects them. The user then presses save and closes the application. This will create a ConfigurationDelta2.xml that will be used for the import.
-When the exe is closed the import will automatically begin and the user can see what is being imported. Some objects are up to date even if they are not meant to be in the prodConf, this is because some resources require references to devConf resources that may not be available in the prodConf.
+When the exe is closed the import will automatically begin and the user can see what is being imported. Some objects are imported again and give the message "up to date" (so are not imported), this is because some resources require references to devConf resources that may not be available in the prodConf.
 
 The import is now done and the new resources are implemented in the prodConf environment.
